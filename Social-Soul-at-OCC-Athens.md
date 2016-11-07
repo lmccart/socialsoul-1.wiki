@@ -36,15 +36,27 @@ To manually start the installation at other times, it's possible to:
 
 # Audio Configuration
 
-The audio for Social Soul comes from 4 client machines.
+The audio for Social Soul comes from 4 client machines (0-3). All clients should be set to maximum volume, and should be set to output audio over their headphone output (they should not be using the HDMI output).
 
-- Client 0 outputs the 90 second long soundtrack as stereo audio. Each channel is doubled using a splitter, and plugged into one channel of both mixers.
-- Client 1 outputs text to speech into channel 2 of the mixer on the left.
-- Client 2 outputs text to speech into channel 1 of the mixer on the left.
-- Client 3 outputs text to speech into channel 1 of the mixer on the right.
+- Client 0 outputs the 90 second long soundtrack as stereo audio. Each channel is doubled using a splitter. The left channel is plugged into channel 2 on the left mixer, the right channel is plugged into channel 2 on the right mixer.
+- Client 1 outputs text to speech into the channel 1 (only left input) of the mixer on the left.
+- Client 2 outputs text to speech into the channel 1 (only right input) of the mixer on the left.
+- Client 3 outputs text to speech into the channel 1 of the right mixer.
 
-All clients should be set to maximum volume, and should be set to output audio over their headphone output rather than over HDMI output.
+On both mixers:
 
-It's very important that the hub doesn't accidentally bump into the lower audio amplifier, because it can press buttons and disable the audio. If there are changes to the configuration on the amplifiers it's possible to factory reset them.
+- Channel 1 gain is at 11 o'clock.
+- Channel 2 gain is at 10 o'clock.
+- All the EQ settings are flat.
+- Master level is maximum.
+- Cross fader is centered.
+
+On the two audio amplifiers:
+
+- The front should read "AUDIO 1" and "0.0 dB".
+- If the front does not read "AUDIO 1", press the input arrows.
+- If the front does not read "0.0 dB" move the volume knob on the right.
+
+It's very important that the hub doesn't accidentally bump into the lower audio amplifier, because it can press buttons and disable the audio. If there are other changes to the configuration on the amplifiers not described here, it's possible to factory reset them.
 
 # iPad Guided Access
