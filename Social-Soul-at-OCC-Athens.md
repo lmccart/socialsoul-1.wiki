@@ -61,9 +61,17 @@ It's very important that the hub doesn't accidentally bump into the lower audio 
 
 # iPad Guided Access
 
+The iPad is configured to display the Social Soul controller app in "guided access mode", which prevents users from navigating away from the page. 
+
+To exit guided access, press the home button 3 times and enter the iPad password. To resume, press the social soul icon in the dock to open the page, and press the home button 3 times to enter guided access mode.
+
+It is possible that the iPad could lose connection to the server overnight. If you find that the screen says "SORRY, PLEASE TRY AGAIN LATER". Touch the screen once, and the page will reload. If you still see the error message (unlikely), check on the admin page that the server is up, and restart if necessary (see the next section for instructions).
+
 # Admin Panel
 
 The monitor, keyboard, and mouse inside the technical room are connected to the server. There are two useful buttons in red:
 
 - Restart: restarts 
 - Restart Chrome
+
+The admin panel also displays the status of the server. If you see "Ready for the next visitor!", all is well. If you see "Not connected to server", click the restart button.
