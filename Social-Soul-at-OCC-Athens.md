@@ -60,3 +60,10 @@ On the two audio amplifiers:
 It's very important that the hub doesn't accidentally bump into the lower audio amplifier, because it can press buttons and disable the audio. If there are other changes to the configuration on the amplifiers not described here, it's possible to factory reset them.
 
 # iPad Guided Access
+
+# Admin Panel
+
+The monitor, keyboard, and mouse inside the technical room are connected to the server. There are two useful buttons in red:
+
+- Restart: restarts 
+- Restart Chrome
