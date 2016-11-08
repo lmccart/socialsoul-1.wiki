@@ -71,7 +71,7 @@ It is possible that the iPad could lose connection to the server overnight. If y
 
 The monitor, keyboard, and mouse inside the technical room are connected to the server. There are two useful buttons in red:
 
-- Restart: restarts 
-- Restart Chrome
+- Restart: restarts all the clients, then the server. Restarting can take up to 5 minutes.
+- Restart Chrome: kills Chrome on all the clients, then the server. Chrome will automatically restart within 5 seconds of being shut down.
 
 The admin panel also displays the status of the server. If you see "Ready for the next visitor!", all is well. If you see "Not connected to server", click the restart button.
